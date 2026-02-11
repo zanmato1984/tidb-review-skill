@@ -1,0 +1,4 @@
+interface:
+  display_name: "TiDB Review Skill"
+  short_description: "Vectorized parity + tests + perf"
+  default_prompt: "Use $tidb-review-skill to review scalar-function changes for vectorized parity, performance, and tests."
